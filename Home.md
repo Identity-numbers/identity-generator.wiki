@@ -1,1 +1,70 @@
-Welcome to the identity-generator wiki!
+Here is the single identitynumber and the recursive identitynumber sequence listed
+
+# (Single) Identity Number
+***
+
+NAME:
+
+DATA:
+12345678, 18273645, 15842673, 13578642, 12345678, 18273645, 15842673, 13578642
+
+OFFSET:
+
+COMMENTS:
+
+REFERENCES:
+
+LINKS:
+
+FORMULA:
+
+EXAMPLE:
+
+MAPLE:
+
+MATHEMATICA:
+
+PROG:
+
+CROSSREFS:
+
+KEYWORD:
+
+AUTHOR:
+Linus Jarbo, Hugo Angulo
+***
+
+
+# Recursive sequence of (single) Identity Number
+***
+
+NAME:
+
+DATA:
+12345678, 18273645, 15842673, 13578642, 12345678, 18273645, 15842673, 13578642
+
+OFFSET:
+
+COMMENTS:
+
+REFERENCES:
+
+LINKS:
+
+FORMULA:
+
+EXAMPLE:
+
+MAPLE:
+
+MATHEMATICA:
+
+PROG:
+
+CROSSREFS:
+
+KEYWORD:
+
+AUTHOR:
+Linus Jarbo, Hugo Angulo
+***
