@@ -1,6 +1,7 @@
 Here is the single identitynumber and the recursive identitynumber sequence listed
 
 # (Single) Identity Number
+![](https://github.com/Identity-numbers/identity-generator/blob/master/github-img/singleIdentityNumber.png)
 ***
 
 NAME:
@@ -37,6 +38,9 @@ Linus Jarbo, Hugo Angulo
 
 
 # Recursive sequence of (single) Identity Number
+
+![](https://github.com/Identity-numbers/identity-generator/blob/master/github-img/RecursiveIdentityNumber.png)
+
 ***
 
 NAME:
